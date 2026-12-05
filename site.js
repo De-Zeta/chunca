@@ -36,10 +36,7 @@ document.addEventListener('keydown', (event) => {
   menuButton.focus();
 });
 
-const primaryLinks = [
-  ...navigation.querySelectorAll('a:not(.button)'),
-  document.querySelector('.header-reserve'),
-];
+const primaryLinks = [...navigation.querySelectorAll('a[href^="#"]')];
 const destinations = primaryLinks.map((link) => ({
   link,
   section: document.getElementById(link.hash.slice(1)),
@@ -57,12 +54,6 @@ function updateScroll() {
   if (current !== currentLink) {
     currentLink?.removeAttribute('aria-current');
     current?.setAttribute('aria-current', 'location');
-    const mobileReserve = navigation.querySelector('.mobile-reserve');
-    if (current?.hash === '#reservas') {
-      mobileReserve.setAttribute('aria-current', 'location');
-    } else {
-      mobileReserve.removeAttribute('aria-current');
-    }
     currentLink = current;
   }
 
