@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Descubrí Chunca en Maco, Santiago del Estero. Puentes aéreos, tirolesa, escalada y gastronomía al aire libre para disfrutar en familia o con amigos."
+    />
+    <meta name="theme-color" content="#f8f5ed" />
+    <title>Chunca · Aventura y gastronomía en Santiago del Estero</title>
+    <link rel="icon" href="assets/img/chunca.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body id="inicio">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="#inicio" aria-label="Chunca, inicio">
+          <img src="assets/img/chunca.png" width="512" height="107" alt="Chunca" />
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="menu-principal"
+          aria-expanded="false"
+          hidden
+        >
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+          Menú
+        </button>
+        <nav class="main-nav" id="menu-principal" aria-label="Navegación principal">
+          <a href="#atracciones">Aventura</a>
+          <a href="#gastronomia">Gastronomía</a>
+          <a href="#tarifas">Tarifas</a>
+          <a href="#horarios">Horarios</a>
+          <a href="#eventos">Eventos</a>
+          <a href="#galeria">Galería</a>
+          <a class="button button-primary mobile-reserve" href="#reservas">Reservar visita</a>
+        </nav>
+        <a class="button button-primary header-reserve" href="#reservas">Reservar visita</a>
+      </div>
+      <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+      <section class="hero dark" aria-labelledby="titulo">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow hero-intro">Maco · Santiago del Estero</p>
+            <h1 id="titulo" class="hero-intro">Aventura.<br /><span>Y buena mesa.</span></h1>
+            <p class="hero-description hero-intro">
+              Puentes aéreos, tirolesa y gastronomía al aire libre. Elegí tu plan y disfrutá Chunca en
+              familia, con amigos o en equipo.
+            </p>
+            <div class="actions hero-intro">
+              <a class="button button-primary" href="#reservas">Reservar una visita</a>
+              <a class="button button-outline" href="#atracciones">Ver atracciones</a>
+            </div>
+          </div>
+          <figure class="hero-visual">
+            <div class="hero-photo">
+              <img
+                src="assets/img/portada.webp"
+                srcset="assets/img/portada-560.webp 560w, assets/img/portada.webp 1080w"
+                sizes="(max-width: 48rem) 88vw, (max-width: 90rem) 42vw, 36rem"
+                alt="Visitante con casco y arnés en uno de los circuitos de Chunca"
+                width="410"
+                height="512"
+                fetchpriority="high"
+              />
+            </div>
+            <a class="hero-hours" href="#horarios">
+              <span class="icon" aria-hidden="true">schedule</span>
+              <span
+                ><strong>Jueves a domingo y feriados</strong
+                ><small>Turnos de 18:30 a 23:30 h</small></span
+              >
+            </a>
+          </figure>
+        </div>
+        <div class="shell metrics">
+          <div>
+            <strong>
+              <span aria-hidden="true"
+                ><span class="metric-value metric-value-wide" data-count-up>55</span>
+                <small>m</small></span
+              >
+              <span class="visually-hidden">55 metros</span>
+            </strong>
+            <span>Tirolesa principal</span>
+          </div>
+          <div>
+            <strong>
+              <span class="metric-value" data-count-up aria-hidden="true">7</span>
+              <span class="visually-hidden">7</span>
+            </strong>
+            <span>Puentes para adultos</span>
+          </div>
+          <div>
+            <strong>
+              <span aria-hidden="true"
+                ><span class="metric-value" data-count-up>6</span> <small>m</small></span
+              >
+              <span class="visually-hidden">6 metros</span>
+            </strong>
+            <span>Palestra de escalada</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experience" id="experiencia" aria-labelledby="experiencia-titulo">
+        <div class="shell">
+          <div class="section-heading heading-split" data-reveal>
+            <div>
+              <p class="eyebrow">La experiencia Chunca</p>
+              <h2 id="experiencia-titulo">Dos sectores.<br />Un mismo lugar.</h2>
+            </div>
+            <p>
+              Podés pasar del circuito en altura a la mesa, los juegos o las canchas. Cada uno elige cómo
+              disfrutar el predio.
+            </p>
+          </div>
+          <div class="experience-grid">
+            <article class="experience-card" data-reveal="left">
+              <a href="#atracciones" class="photo-card">
+                <img
+                  src="assets/img/recreacion.webp"
+                  alt=""
+                  width="410"
+                  height="512"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="photo-card-copy">
+                  <span class="tag">Circuitos en altura</span>
+                  <h3>Sector recreación</h3>
+                  <p>Puentes, tirolesa y escalada con guías y equipo de seguridad.</p>
+                  <span class="text-link">Explorar atracciones</span>
+                </div>
+              </a>
+            </article>
+            <article class="experience-card" data-reveal="right">
+              <a href="#gastronomia" class="photo-card food-card">
+                <img
+                  src="assets/img/galeria-sobremesa.webp"
+                  alt=""
+                  width="410"
+                  height="512"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="photo-card-copy">
+                  <span class="tag">Comida y juegos</span>
+                  <h3>Sector gastronómico</h3>
+                  <p>Una mesa para compartir, juegos infantiles y canchas al aire libre.</p>
+                  <span class="text-link">Conocer el sector</span>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark attractions" id="atracciones" aria-labelledby="atracciones-titulo">
+        <div class="shell">
+          <div class="section-heading heading-split" data-reveal>
+            <div>
+              <p class="eyebrow">Sector recreación</p>
+              <h2 id="atracciones-titulo">Aventura en altura</h2>
+            </div>
+            <p>
+              Combiná las atracciones en un mismo circuito. Todas las opciones incluyen arnés, casco y
+              guía.
+            </p>
+          </div>
+          <div class="attractions-grid">
+            <article class="attraction-card" data-reveal="left">
+              <div class="attraction-photo">
+                <img
+                  src="assets/img/tirolesa.webp"
+                  alt="Recorrido de la tirolesa sobre el predio"
+                  width="410"
+                  height="512"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-detail">55 metros de largo</p>
+                <h3>Tirolesa principal</h3>
+                <p>Recorré el predio desde el aire en la tirolesa más larga de Chunca.</p>
+              </div>
+            </article>
+            <article class="attraction-card" data-reveal>
+              <div class="attraction-photo">
+                <img
+                  src="assets/img/puentes.webp"
+                  alt="Circuito de puentes suspendidos sobre el césped"
+                  width="410"
+                  height="512"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-detail">7 puentes para adultos</p>
+                <h3>Puentes aéreos</h3>
+                <p>Poné a prueba tu equilibrio en un circuito de siete puentes colgantes.</p>
+              </div>
+            </article>
+            <article class="attraction-card" data-reveal>
+              <div class="attraction-photo">
+                <img
+                  src="assets/img/palestra.webp"
+                  alt="Tres visitantes con casco y arnés frente a la pared de escalada"
+                  width="410"
+                  height="512"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-detail">6 metros de altura</p>
+                <h3>Palestra de escalada</h3>
+                <p>Probá la pared de escalada con distintos niveles y la asistencia del equipo.</p>
+              </div>
+            </article>
+            <article class="attraction-card" data-reveal="right">
+              <div class="attraction-photo">
+                <img
+                  src="assets/img/infantil.webp"
+                  alt="Tramo del circuito infantil con escalones de madera suspendidos"
+                  width="410"
+                  height="512"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-detail">3 puentes y una tirolesita</p>
+                <h3>Circuito infantil</h3>
+                <p>Un recorrido pensado para que los más chicos tengan su primera aventura en altura.</p>
+              </div>
+            </article>
+          </div>
+          <a class="button button-outline section-action" href="#tarifas">Ver circuitos y tarifas</a>
+        </div>
+      </section>
+
+      <section class="section dining" id="gastronomia" aria-labelledby="gastronomia-titulo">
+        <div class="shell dining-grid">
+          <div class="dining-photos" data-reveal>
+            <img
+              class="dining-main"
+              src="assets/img/gastronomia.webp"
+              alt="Amigas compartiendo una mesa en el sector gastronómico"
+              width="410"
+              height="512"
+              loading="lazy"
+              decoding="async"
+            />
+            <img
+              class="dining-inset"
+              src="assets/img/comida.webp"
+              alt="Sándwich con papas fritas"
+              width="410"
+              height="512"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div data-reveal>
+            <p class="eyebrow">Sector gastronómico</p>
+            <h2 id="gastronomia-titulo">Comé, jugá y quedate un rato más</h2>
+            <p class="section-description">
+              Mientras unos vuelven del circuito, otros ya están en la mesa. El sector gastronómico abre
+              durante toda la visita.
+            </p>
+            <ul class="dining-list">
+              <li>
+                <span class="icon" aria-hidden="true">restaurant</span>
+                <div>
+                  <h3>Gastronomía</h3>
+                  <p>Platos para compartir y disfrutar sin apuro.</p>
+                </div>
+              </li>
+              <li>
+                <span class="icon" aria-hidden="true">park</span>
+                <div>
+                  <h3>Juegos infantiles</h3>
+                  <p>Hamacas, casita del árbol y arenero.</p>
+                </div>
+              </li>
+              <li>
+                <span class="icon" aria-hidden="true">sports_soccer</span>
+                <div>
+                  <h3>Canchas deportivas</h3>
+                  <p>Fútbol, mini fútbol, fútbol tenis y aro de básquet.</p>
+                </div>
+              </li>
+            </ul>
+            <a class="button button-secondary" href="#reservas" data-interest="gastronomia"
+              >Consultar por gastronomía</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section planning" id="tarifas" aria-labelledby="tarifas-titulo">
+        <div class="shell">
+          <div class="section-heading heading-split" data-reveal>
+            <div>
+              <p class="eyebrow">Planificá tu visita</p>
+              <h2 id="tarifas-titulo">Circuitos y tarifas</h2>
+            </div>
+            <p>
+              Elegí según la altura de quienes participan y las actividades que quieren hacer. Consultá
+              los valores vigentes al reservar.
+            </p>
+          </div>
+          <div class="pricing-grid">
+            <div class="price-list" data-reveal>
+              <section aria-labelledby="tarifas-adultos">
+                <h3 id="tarifas-adultos">Adultos</h3>
+                <dl class="price-rows">
+                  <div>
+                    <dt>Circuito completo<span>7 puentes + tirolesa + palestra</span></dt>
+                    <dd>$18.000</dd>
+                  </div>
+                  <div>
+                    <dt>
+                      Puentes + actividad<span
+                        >Puentes y una actividad a elección: tirolesa o palestra</span
+                      >
+                    </dt>
+                    <dd>$16.000</dd>
+                  </div>
+                  <div>
+                    <dt>Tirolesa + palestra<span>Tirolesa de 55 m y palestra de 6 m</span></dt>
+                    <dd>$14.000</dd>
+                  </div>
+                </dl>
+              </section>
+              <section aria-labelledby="tarifas-menores">
+                <h3 id="tarifas-menores">Menores de 1,50 m</h3>
+                <dl class="price-rows">
+                  <div>
+                    <dt>Circuito completo<span>Puentes infantiles + tirolesa + palestra</span></dt>
+                    <dd>$14.000</dd>
+                  </div>
+                  <div>
+                    <dt>Tirolesa + palestra</dt>
+                    <dd>$12.000</dd>
+                  </div>
+                </dl>
+              </section>
+              <section aria-labelledby="tarifas-peques">
+                <h3 id="tarifas-peques">Peques</h3>
+                <dl class="price-rows">
+                  <div>
+                    <dt>Puentes + palestra<span>Con asistencia de un mayor</span></dt>
+                    <dd>$10.000</dd>
+                  </div>
+                </dl>
+              </section>
+            </div>
+            <article class="family-card dark" data-reveal>
+              <img
+                src="assets/img/familia.webp"
+                alt="Dos participantes con casco y arnés sobre una plataforma del circuito"
+                width="410"
+                height="512"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="card-body">
+                <p class="card-detail">2 adultos y 2 menores</p>
+                <h3>Combo familiar</h3>
+                <p>Incluye el circuito completo para adultos y para niños.</p>
+                <a class="button button-primary" href="#reservas" data-interest="combo"
+                  >Consultar el combo</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section schedule" id="horarios" aria-labelledby="horarios-titulo">
+        <div class="shell">
+          <div class="section-heading heading-split" data-reveal>
+            <div>
+              <p class="eyebrow">Turnos del circuito</p>
+              <h2 id="horarios-titulo">Horarios y entradas</h2>
+            </div>
+            <p>
+              Consultá disponibilidad por WhatsApp. También podés comprar las entradas en la boletería
+              del predio.
+            </p>
+          </div>
+          <dl class="schedule-grid" data-reveal>
+            <div>
+              <dt><span class="icon" aria-hidden="true">calendar_month</span>Días de apertura</dt>
+              <dd>Jue a dom</dd>
+              <dd class="schedule-note">También feriados</dd>
+            </div>
+            <div>
+              <dt><span class="icon" aria-hidden="true">schedule</span>Primer turno</dt>
+              <dd>18:30 h</dd>
+            </div>
+            <div>
+              <dt><span class="icon" aria-hidden="true">bedtime</span>Último turno</dt>
+              <dd>23:30 h</dd>
+            </div>
+            <div>
+              <dt><span class="icon" aria-hidden="true">timer</span>Salidas</dt>
+              <dd>Cada 30 min</dd>
+              <dd class="schedule-note">Duración de 1 hora</dd>
+            </div>
+          </dl>
+          <p class="schedule-footnote" data-reveal>
+            Las entradas para menores de 1,50 m y peques se compran en boletería.
+          </p>
+        </div>
+      </section>
+
+      <section class="section events" id="eventos" aria-labelledby="eventos-titulo">
+        <div class="shell">
+          <div class="section-heading heading-split" data-reveal>
+            <div>
+              <p class="eyebrow">Eventos a medida</p>
+              <h2 id="eventos-titulo">Viví Chunca a tu manera</h2>
+            </div>
+            <p>
+              Contanos cuántos son y qué quieren hacer. Armamos una jornada que combine aventura, juegos
+              y gastronomía para el grupo.
+            </p>
+          </div>
+          <div class="events-grid">
+            <article class="event-card" data-reveal="left">
+              <span class="icon" aria-hidden="true">cake</span>
+              <h3>Cumpleaños</h3>
+              <p>Festejá al aire libre con circuito, juegos y una mesa para compartir.</p>
+              <a class="text-link" href="#reservas" data-interest="cumpleanos"
+                >Consultar por un cumpleaños</a
+              >
+            </article>
+            <article class="event-card" data-reveal>
+              <span class="icon" aria-hidden="true">school</span>
+              <h3>Colegios</h3>
+              <p>Jornadas recreativas con actividades adaptadas a las edades del grupo.</p>
+              <a class="text-link" href="#reservas" data-interest="colegios"
+                >Consultar por una visita escolar</a
+              >
+            </article>
+            <article class="event-card" data-reveal="right">
+              <span class="icon" aria-hidden="true">groups</span>
+              <h3>Empresas</h3>
+              <p>Actividades en altura, canchas y gastronomía para compartir en equipo.</p>
+              <a class="text-link" href="#reservas" data-interest="empresas"
+                >Consultar por un evento de equipo</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery" id="galeria" aria-labelledby="galeria-titulo">
+        <div class="shell">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Galería</p>
+            <h2 id="galeria-titulo">Un día en Chunca</h2>
+          </div>
+          <div class="gallery-grid">
+            <a class="gallery-item" href="assets/img/galeria-visitante.webp" data-reveal
+              ><img
+                src="assets/img/galeria-visitante.webp"
+                alt="Visitante rumbo al circuito de aventura"
+                width="410"
+                height="512"
+                loading="lazy"
+                decoding="async"
+              /><span class="icon" aria-hidden="true">zoom_in</span></a
+            >
+            <a class="gallery-item" href="assets/img/puentes.webp" data-reveal
+              ><img
+                src="assets/img/puentes.webp"
+                alt="Puentes aéreos del predio"
+                width="410"
+                height="512"
+                loading="lazy"
+                decoding="async"
+              /><span class="icon" aria-hidden="true">zoom_in</span></a
+            >
+            <a class="gallery-item" href="assets/img/galeria-cena.webp" data-reveal
+              ><img
+                src="assets/img/galeria-cena.webp"
+                alt="Amigos compartiendo la cena"
+                width="410"
+                height="512"
+                loading="lazy"
+                decoding="async"
+              /><span class="icon" aria-hidden="true">zoom_in</span></a
+            >
+            <a class="gallery-item" href="assets/img/galeria-escalada.webp" data-reveal
+              ><img
+                src="assets/img/galeria-escalada.webp"
+                alt="Visitante preparándose para subir la palestra"
+                width="410"
+                height="512"
+                loading="lazy"
+                decoding="async"
+              /><span class="icon" aria-hidden="true">zoom_in</span></a
+            >
+            <a class="gallery-item" href="assets/img/galeria-sobremesa.webp" data-reveal
+              ><img
+                src="assets/img/galeria-sobremesa.webp"
+                alt="Brindis en el sector gastronómico"
+                width="410"
+                height="512"
+                loading="lazy"
+                decoding="async"
+              /><span class="icon" aria-hidden="true">zoom_in</span></a
+            >
+            <a class="gallery-item" href="assets/img/galeria-predio.webp" data-reveal
+              ><img
+                src="assets/img/galeria-predio.webp"
+                alt="Canchas y espacios verdes de Chunca"
+                width="410"
+                height="512"
+                loading="lazy"
+                decoding="async"
+              /><span class="icon" aria-hidden="true">zoom_in</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact dark" id="reservas" aria-labelledby="reservas-titulo">
+        <div class="shell contact-grid">
+          <div data-reveal>
+            <p class="eyebrow">Reservas y contacto</p>
+            <h2 id="reservas-titulo">¿Cuándo venís a Chunca?</h2>
+            <p class="section-description">
+              Contanos qué plan tienen y cuántos vienen. Te respondemos por WhatsApp para coordinar la
+              visita y confirmar disponibilidad.
+            </p>
+            <address class="contact-links">
+              <a href="https://wa.me/5493874756392" id="contacto-whatsapp"
+                ><span class="icon" aria-hidden="true">chat</span
+                ><span><small>WhatsApp</small><strong>+54 9 3874 75-6392</strong></span></a
+              >
+              <a href="mailto:chuncadiez@gmail.com"
+                ><span class="icon" aria-hidden="true">mail</span
+                ><span><small>Correo</small><strong>chuncadiez@gmail.com</strong></span></a
+              >
+              <a
+                href="https://www.google.com/maps/search/?api=1&amp;query=Chunca%20Maco%20Santiago%20del%20Estero"
+                ><span class="icon" aria-hidden="true">location_on</span
+                ><span><small>Cómo llegar</small><strong>Maco, Santiago del Estero</strong></span></a
+              >
+            </address>
+          </div>
+          <div class="booking-card" data-reveal>
+            <form id="reserva-form" hidden aria-describedby="reserva-ayuda">
+              <h3>Consultá disponibilidad</h3>
+              <p id="reserva-ayuda">Vamos a preparar tu mensaje. Revisalo y envialo desde WhatsApp.</p>
+              <div class="form-grid">
+                <label class="field field-full" for="nombre"
+                  >Nombre y apellido<input
+                    id="nombre"
+                    name="nombre"
+                    type="text"
+                    autocomplete="name"
+                    required
+                    maxlength="90"
+                    placeholder="Tu nombre"
+                /></label>
+                <label class="field" for="fecha"
+                  >Fecha estimada<input id="fecha" name="fecha" type="date" required
+                /></label>
+                <label class="field" for="personas"
+                  >Cantidad de personas<input
+                    id="personas"
+                    name="personas"
+                    type="number"
+                    inputmode="numeric"
+                    min="1"
+                    max="9999"
+                    required
+                    placeholder="Ej. 4"
+                /></label>
+                <label class="field field-full" for="interes"
+                  >¿Qué plan te interesa?
+                  <select id="interes" name="interes" required>
+                    <option value="" disabled selected>Elegí una opción</option>
+                    <option value="aventura">Circuitos de aventura</option>
+                    <option value="dia-completo">Aventura y gastronomía</option>
+                    <option value="gastronomia">Gastronomía y juegos</option>
+                    <option value="combo">Combo familiar</option>
+                    <option value="cumpleanos">Cumpleaños</option>
+                    <option value="colegios">Visita escolar</option>
+                    <option value="empresas">Evento de empresa</option>
+                    <option value="otro">Otra consulta</option>
+                  </select>
+                </label>
+                <label class="field field-full" for="mensaje"
+                  ><span>Mensaje <span class="optional">(opcional)</span></span
+                  ><textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="3"
+                    maxlength="400"
+                    placeholder="Contanos si vienen peques o qué actividades les interesan."
+                  ></textarea>
+                </label>
+              </div>
+              <button class="button button-primary booking-submit" type="submit">
+                <span class="icon" aria-hidden="true">chat</span> Continuar en WhatsApp
+              </button>
+            </form>
+            <noscript
+              ><p>
+                Contactanos por <a class="text-link" href="https://wa.me/5493874756392">WhatsApp</a> para
+                coordinar tu visita.
+              </p></noscript
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer dark">
+      <div class="shell">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="#inicio" aria-label="Chunca, volver al inicio"
+              ><img src="assets/img/chunca.png" width="512" height="107" alt="Chunca"
+            /></a>
+            <p>Aventura y gastronomía al aire libre.</p>
+          </div>
+          <nav aria-label="Navegación del pie de página">
+            <h2>Explorá</h2>
+            <ul>
+              <li><a href="#experiencia">La experiencia</a></li>
+              <li><a href="#atracciones">Aventura</a></li>
+              <li><a href="#gastronomia">Gastronomía</a></li>
+              <li><a href="#eventos">Eventos</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Visitanos</h2>
+            <ul>
+              <li><a href="#horarios">Horarios y entradas</a></li>
+              <li><a href="#tarifas">Circuitos y tarifas</a></li>
+              <li><a href="#reservas">Reservas y contacto</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© Chunca</span><span>Maco · Santiago del Estero, Argentina</span>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="lightbox" id="galeria-ampliada" aria-labelledby="foto-leyenda">
+      <div class="lightbox-toolbar">
+        <p id="foto-contador" role="status"></p>
+        <button class="icon-button" type="button" data-close aria-label="Cerrar galería" autofocus>
+          <span class="icon" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <figure class="lightbox-figure">
+        <img
+          id="foto-ampliada"
+          src="assets/img/galeria-visitante.webp"
+          alt="Visitante rumbo al circuito de aventura"
+          width="410"
+          height="512"
+          loading="lazy"
+        />
+        <figcaption id="foto-leyenda"></figcaption>
+      </figure>
+      <div class="lightbox-controls">
+        <button class="button button-outline" type="button" data-previous>Anterior</button>
+        <button class="button button-outline" type="button" data-next>Siguiente</button>
+      </div>
+    </dialog>
+  </body>
+</html>
